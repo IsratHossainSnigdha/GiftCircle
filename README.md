@@ -1,4 +1,4 @@
-&#x20;\<div align="center">
+<div align="center">
 
 # 🎁 GiftCircle
 
@@ -6,12 +6,7 @@
 
 *A social group-gifting and contribution management platform.*
 
-
-
-\
-
-
-\</div>
+</div>
 
 ---
 
@@ -25,42 +20,41 @@ Whether it's a birthday, wedding, graduation, or a meaningful cause, GiftCircle 
 
 ### ✨ Features
 
-| Feature                 | Description                                          |
-| :---------------------- | :--------------------------------------------------- |
-| 🎁 Gift Circles         | Create circles and invite friends to contribute.     |
+| Feature | Description |
+|:---|:---|
+| 🎁 Gift Circles | Create circles and invite friends to contribute. |
 | 💰 Contribution Tracker | Track contributions, goals, and collection progress. |
-| 💳 Social Payments      | Simulated send and request money features.           |
-| 📝 Wishlists            | Create and share personal gift wishlists.            |
-| 🎅 Secret Santa         | Organize gift exchanges with random assignments.     |
-| ❤️ Fundraising          | Create campaigns for approved causes.                |
-| 🔔 Notifications        | Receive updates and reminders.                       |
+| 💳 Social Payments | Simulated send and request money features. |
+| 📝 Wishlists | Create and share personal gift wishlists. |
+| 🎅 Secret Santa | Organize gift exchanges with random assignments. |
+| ❤️ Fundraising | Create campaigns for approved causes. |
+| 🔔 Notifications | Receive updates and reminders. |
 
 ### 🛠️ Technology Stack
 
-| Layer          | Technology                                   |
-| :------------- | :------------------------------------------- |
-| Frontend       | React.js, HTML, CSS, JavaScript, Bootstrap 5 |
-| Backend        | ASP.NET Core Web API, C#                     |
-| Database       | Microsoft SQL Server                         |
-| ORM            | Entity Framework Core                        |
-| Authentication | ASP.NET Core Identity, JWT                   |
-| Payment        | SSLCOMMERZ Sandbox                           |
-| Tools          | Visual Studio, VS Code, Git, GitHub, Postman |
+| Layer | Technology |
+|:---|:---|
+| Frontend | React.js, HTML, CSS, JavaScript, Bootstrap 5 |
+| Backend | ASP.NET Core Web API, C# |
+| Database | Microsoft SQL Server |
+| ORM | Entity Framework Core |
+| Authentication | ASP.NET Core Identity, JWT |
+| Payment | SSLCOMMERZ Sandbox |
+| Tools | Visual Studio, VS Code, Git, GitHub, Postman |
 
 ### 🏗️ System Architecture
 
 ```mermaid
 flowchart TD
-    A["🖥️ React Frontend"] -->|"REST API / JSON"| B["⚙️ ASP.NET Core Web API"]
-    B --> C["🔄 Entity Framework Core"]
-    C --> D[("🗄️ SQL Server")]
-    B <-->|"Sandbox Payment"| E["💳 SSLCOMMERZ"]
+    A["React Frontend"] -->|"REST API / JSON"| B["ASP.NET Core Web API"]
+    B --> C["Entity Framework Core"]
+    C --> D[("SQL Server")]
+    B <-->|"Sandbox Payment"| E["SSLCOMMERZ"]
 ```
 
 ### 🚀 Getting Started
 
 **Prerequisites**
-
 - Node.js and npm
 - .NET SDK
 - Microsoft SQL Server
@@ -111,12 +105,12 @@ dotnet run
 
 ### 👥 Meet the Team
 
-| Student ID  | Team Member           |
-| :---------- | :-------------------- |
-| 20230204002 | Talha Osman Morshed   |
+| Student ID | Team Member |
+|:---|:---|
+| 20230204002 | Talha Osman Morshed |
 | 20230204012 | Israt Hossain Snigdha |
-| 20230204017 | Ishrat Jahan Ifa      |
-| 20230204116 | Irin Rahman Ratri     |
+| 20230204017 | Ishrat Jahan Ifa |
+| 20230204116 | Irin Rahman Ratri |
 
 **Course:** CSE 3224 — Information System Design & Software Engineering Lab
 
@@ -126,29 +120,31 @@ dotnet run
 
 ---
 
-\<details> \<summary>🎯 Our Vision\</summary>
+<details>
+<summary>🎯 Our Vision</summary>
 
 To make group gifting more organized, transparent, and accessible while helping people celebrate meaningful moments together.
 
-\</details>
+</details>
 
-\<details>
-\<summary>🔐 Payment & Security\</summary>
+<details>
+<summary>🔐 Payment & Security</summary>
 
 SSLCOMMERZ Sandbox is used for testing payment integration. Social send/request money features are simulated. The prototype does not provide a real user-to-user wallet or payout service.
 
-\</details>
+</details>
 
-\<details> \<summary>📚 Project Information\</summary>
+<details>
+<summary>📚 Project Information</summary>
 
 Developed as part of the CSE 3224 Information System Design & Software Engineering Lab course at AUST.
 
-\</details>
+</details>
 
-\<div align="center">
+<div align="center">
 
 **Made with ❤️ by Team GiftCircle**
 
 *Give Together. Celebrate Together.*
 
-\</div>
+</div>
