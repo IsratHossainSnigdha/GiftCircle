@@ -1,312 +1,154 @@
-# &#x20;<div align="center">
+&#x20;\<div align="center">
 
-# 
+# 🎁 GiftCircle
 
-# \# 🎁 GiftCircle
+**Give Together. Celebrate Together.**
 
-# 
+*A social group-gifting and contribution management platform.*
 
-# \### Give Together. Celebrate Together.
 
-# 
 
-# \*\*Making group gifting, contributions, and celebrations effortless.\*\*
+\
 
-# 
 
-# !\[Status](https://img.shields.io/badge/Project-In%20Development-ff69b4?style=for-the-badge)
+\</div>
 
-# !\[React](https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)
+---
 
-# !\[.NET](https://img.shields.io/badge/.NET-Backend-512BD4?style=for-the-badge\&logo=dotnet)
+### 💝 About
 
-# !\[SQL Server](https://img.shields.io/badge/SQL%20Server-Database-CC2927?style=for-the-badge\&logo=microsoftsqlserver)
+GiftCircle brings people together to celebrate special moments through organized group gifting and shared contributions.
 
-# 
+Whether it's a birthday, wedding, graduation, or a meaningful cause, GiftCircle makes collecting contributions, managing shared gifts, and tracking progress easier.
 
-# </div>
+**One circle. Many contributions. One beautiful celebration.**
 
-# 
+### ✨ Features
 
-# \---
+| Feature                 | Description                                          |
+| :---------------------- | :--------------------------------------------------- |
+| 🎁 Gift Circles         | Create circles and invite friends to contribute.     |
+| 💰 Contribution Tracker | Track contributions, goals, and collection progress. |
+| 💳 Social Payments      | Simulated send and request money features.           |
+| 📝 Wishlists            | Create and share personal gift wishlists.            |
+| 🎅 Secret Santa         | Organize gift exchanges with random assignments.     |
+| ❤️ Fundraising          | Create campaigns for approved causes.                |
+| 🔔 Notifications        | Receive updates and reminders.                       |
 
-# 
+### 🛠️ Technology Stack
 
-# \## 💝 What is GiftCircle?
+| Layer          | Technology                                   |
+| :------------- | :------------------------------------------- |
+| Frontend       | React.js, HTML, CSS, JavaScript, Bootstrap 5 |
+| Backend        | ASP.NET Core Web API, C#                     |
+| Database       | Microsoft SQL Server                         |
+| ORM            | Entity Framework Core                        |
+| Authentication | ASP.NET Core Identity, JWT                   |
+| Payment        | SSLCOMMERZ Sandbox                           |
+| Tools          | Visual Studio, VS Code, Git, GitHub, Postman |
 
-# 
+### 🏗️ System Architecture
 
-# GiftCircle is a social group-gifting and contribution management platform that brings people together to celebrate special moments.
+```mermaid
+flowchart TD
+    A["🖥️ React Frontend"] -->|"REST API / JSON"| B["⚙️ ASP.NET Core Web API"]
+    B --> C["🔄 Entity Framework Core"]
+    C --> D[("🗄️ SQL Server")]
+    B <-->|"Sandbox Payment"| E["💳 SSLCOMMERZ"]
+```
 
-# 
+### 🚀 Getting Started
 
-# Whether it's a birthday, wedding, graduation, or a meaningful cause, GiftCircle makes it easier to organize contributions, manage shared gifts, and celebrate together.
+**Prerequisites**
 
-# 
+- Node.js and npm
+- .NET SDK
+- Microsoft SQL Server
+- Git
 
-# \*\*One circle. Many contributions. One beautiful celebration.\*\*
+**1. Clone the repository**
 
-# 
+```bash
+git clone https://github.com/YOUR_USERNAME/GiftCircle.git
+cd GiftCircle
+```
 
-# \## ✨ Features
+**2. Run the frontend**
 
-# 
+```bash
+cd client/giftcircle-ui
+npm install
+npm run dev
+```
 
-# | 🎀 Feature | 💡 Description |
+**3. Run the backend**
 
-# |:---|:---|
+Open another terminal:
 
-# | 🎁 Gift Circles | Create circles and invite friends to contribute. |
+```bash
+cd server/GiftCircle.API
+dotnet restore
+dotnet run
+```
 
-# | 💰 Contribution Tracker | Track contributions, goals, and collection progress. |
+### 📊 Development Progress
 
-# | 💳 Social Payments | Simulated send and request money features. |
+- [x] GitHub repository setup
+- [x] React frontend scaffold
+- [x] ASP.NET Core Web API scaffold
+- [x] Swagger configuration
+- [ ] SQL Server database connection
+- [ ] User registration and authentication
+- [ ] User profile management
+- [ ] GiftCircle creation and joining
+- [ ] Contribution management
+- [ ] SSLCOMMERZ sandbox integration
+- [ ] Wishlist management
+- [ ] Secret Santa
+- [ ] Fundraising campaigns
+- [ ] Notifications
+- [ ] Testing and deployment
 
-# | 📝 Wishlists | Create and share personal gift wishlists. |
+### 👥 Meet the Team
 
-# | 🎅 Secret Santa | Organize gift exchanges with random assignments. |
+| Student ID  | Team Member           |
+| :---------- | :-------------------- |
+| 20230204002 | Talha Osman Morshed   |
+| 20230204012 | Israt Hossain Snigdha |
+| 20230204017 | Ishrat Jahan Ifa      |
+| 20230204116 | Irin Rahman Ratri     |
 
-# | ❤️ Fundraising | Create campaigns for approved causes. |
+**Course:** CSE 3224 — Information System Design & Software Engineering Lab
 
-# | 🔔 Notifications | Stay updated with reminders and activities. |
+**Department:** Computer Science and Engineering
 
-# 
+**University:** Ahsanullah University of Science and Technology
 
-# \## 🛠️ Tech Stack
+---
 
-# 
+\<details> \<summary>🎯 Our Vision\</summary>
 
-# | Layer | Technology |
+To make group gifting more organized, transparent, and accessible while helping people celebrate meaningful moments together.
 
-# |:---|:---|
+\</details>
 
-# | Frontend | React.js, HTML, CSS, JavaScript, Bootstrap 5 |
+\<details>
+\<summary>🔐 Payment & Security\</summary>
 
-# | Backend | ASP.NET Core Web API, C# |
+SSLCOMMERZ Sandbox is used for testing payment integration. Social send/request money features are simulated. The prototype does not provide a real user-to-user wallet or payout service.
 
-# | Database | Microsoft SQL Server |
+\</details>
 
-# | ORM | Entity Framework Core |
+\<details> \<summary>📚 Project Information\</summary>
 
-# | Authentication | ASP.NET Core Identity, JWT |
+Developed as part of the CSE 3224 Information System Design & Software Engineering Lab course at AUST.
 
-# | Payment | SSLCOMMERZ Sandbox |
+\</details>
 
-# | Tools | Visual Studio, VS Code, Git, GitHub, Postman |
+\<div align="center">
 
-# 
+**Made with ❤️ by Team GiftCircle**
 
-# \## 🏗️ System Architecture
+*Give Together. Celebrate Together.*
 
-# 
-
-# ```mermaid
-
-# flowchart TD
-
-# &#x20;   A\["🖥️ React Frontend"] -->|"REST API / JSON"| B\["⚙️ ASP.NET Core Web API"]
-
-# &#x20;   B --> C\["🔄 Entity Framework Core"]
-
-# &#x20;   C --> D\[("🗄️ SQL Server")]
-
-# &#x20;   B <-->|"Sandbox Payment"| E\["💳 SSLCOMMERZ"]
-
-# ```
-
-# 
-
-# \## 🚀 Getting Started
-
-# 
-
-# \### Prerequisites
-
-# 
-
-# \- Node.js and npm
-
-# \- .NET SDK
-
-# \- Microsoft SQL Server
-
-# \- Git
-
-# 
-
-# \### Clone the repository
-
-# 
-
-# ```bash
-
-# git clone https://github.com/YOUR\_USERNAME/GiftCircle.git
-
-# cd GiftCircle
-
-# ```
-
-# 
-
-# \### Start the frontend
-
-# 
-
-# ```bash
-
-# cd client/giftcircle-ui
-
-# npm install
-
-# npm run dev
-
-# ```
-
-# 
-
-# \### Start the backend
-
-# 
-
-# Open another terminal:
-
-# 
-
-# ```bash
-
-# cd server/GiftCircle.API
-
-# dotnet restore
-
-# dotnet run
-
-# ```
-
-# 
-
-# \## 📊 Development Roadmap
-
-# 
-
-# \- \[x] GitHub repository setup
-
-# \- \[x] React frontend scaffold
-
-# \- \[x] ASP.NET Core Web API scaffold
-
-# \- \[x] Swagger configuration
-
-# \- \[ ] SQL Server database connection
-
-# \- \[ ] User registration and authentication
-
-# \- \[ ] User profile management
-
-# \- \[ ] GiftCircle creation and joining
-
-# \- \[ ] Contribution management
-
-# \- \[ ] SSLCOMMERZ sandbox integration
-
-# \- \[ ] Wishlist management
-
-# \- \[ ] Secret Santa
-
-# \- \[ ] Fundraising campaigns
-
-# \- \[ ] Notifications
-
-# \- \[ ] Testing and deployment
-
-# 
-
-# \## 👥 Meet the Team
-
-# 
-
-# | Student ID | Team Member |
-
-# |:---|:---|
-
-# | 20230204002 | Talha Osman Morshed |
-
-# | 20230204012 | Israt Hossain Snigdha |
-
-# | 20230204017 | Ishrat Jahan Ifa |
-
-# | 20230204116 | Irin Rahman Ratri |
-
-# 
-
-# \*\*Course:\*\* CSE 3224 — Information System Design \& Software Engineering Lab
-
-# 
-
-# \*\*Department:\*\* Computer Science and Engineering
-
-# 
-
-# \*\*University:\*\* Ahsanullah University of Science and Technology
-
-# 
-
-# \---
-
-# 
-
-# <details>
-
-# <summary>🎯 Our Vision</summary>
-
-# 
-
-# To make group gifting more organized, transparent, and accessible while helping people celebrate meaningful moments together.
-
-# 
-
-# </details>
-
-# 
-
-# <details>
-
-# <summary>🔐 Payment \& Security Note</summary>
-
-# 
-
-# SSLCOMMERZ Sandbox is intended for testing payment integration. Social send/request money features are simulated. The prototype does not provide a real user-to-user wallet or payout service.
-
-# 
-
-# </details>
-
-# 
-
-# <details>
-
-# <summary>📚 Project Information</summary>
-
-# 
-
-# This project is developed as part of the CSE 3224 Information System Design \& Software Engineering Lab course at AUST.
-
-# 
-
-# </details>
-
-# 
-
-# <div align="center">
-
-# 
-
-# \### Made with ❤️ by Team GiftCircle
-
-# 
-
-# \*\*Give Together. Celebrate Together.\*\*
-
-# 
-
-# </div>
-
+\</div>
