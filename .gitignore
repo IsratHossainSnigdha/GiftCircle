@@ -245,6 +245,22 @@ csx/
 ecf/
 rcf/
 
+# .NET
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+
+# React
+**/node_modules/
+**/dist/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
 # Windows Store app package directories and files
 AppPackages/
 BundleArtifacts/

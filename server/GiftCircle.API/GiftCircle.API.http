@@ -1,0 +1,11 @@
+@GiftCircle.API_HostAddress = http://localhost:5198
+
+GET {{GiftCircle.API_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{GiftCircle.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
