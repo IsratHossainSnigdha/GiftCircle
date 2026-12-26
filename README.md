@@ -1,6 +1,6 @@
-<div align="center">
-
 # 🎁 GiftCircle
+
+<div align="center">
 
 **Give Together. Celebrate Together.**
 
@@ -10,7 +10,7 @@
 
 ---
 
-### 💝 About
+## 💝 About
 
 GiftCircle brings people together to celebrate special moments through organized group gifting and shared contributions.
 
@@ -18,7 +18,7 @@ Whether it's a birthday, wedding, graduation, or a meaningful cause, GiftCircle 
 
 **One circle. Many contributions. One beautiful celebration.**
 
-### ✨ Features
+## ✨ Features
 
 | Feature | Description |
 |:---|:---|
@@ -26,48 +26,87 @@ Whether it's a birthday, wedding, graduation, or a meaningful cause, GiftCircle 
 | 💰 Contribution Tracker | Track contributions, goals, and collection progress. |
 | 💳 Social Payments | Simulated send and request money features. |
 | 📝 Wishlists | Create and share personal gift wishlists. |
-| 🎅 Secret Santa | Organize gift exchanges with random assignments. |
+| 🎉 Secret Santa | Organize gift exchanges with random assignments. |
 | ❤️ Fundraising | Create campaigns for approved causes. |
 | 🔔 Notifications | Receive updates and reminders. |
 
-### 🛠️ Technology Stack
+## 🏗️ System Architecture
 
-| Layer | Technology |
-|:---|:---|
-| Frontend | React.js, HTML, CSS, JavaScript, Bootstrap 5 |
-| Backend | ASP.NET Core Web API, C# |
-| Database | Microsoft SQL Server |
-| ORM | Entity Framework Core |
-| Authentication | ASP.NET Core Identity, JWT |
-| Payment | SSLCOMMERZ Sandbox |
-| Tools | Visual Studio, VS Code, Git, GitHub, Postman |
+GiftCircle follows a client-server architecture, separating the frontend application from the backend API.
 
-### 🏗️ System Architecture
-
-```mermaid
-flowchart TD
-    A["React Frontend"] -->|"REST API / JSON"| B["ASP.NET Core Web API"]
-    B --> C["Entity Framework Core"]
-    C --> D[("SQL Server")]
-    B <-->|"Sandbox Payment"| E["SSLCOMMERZ"]
+```text
+GiftCircle/
+│
+├── client/
+│   └── giftcircle-ui/
+│       ├── public/
+│       └── src/
+│           ├── app/
+│           ├── components/
+│           │   ├── brand/
+│           │   ├── layout/
+│           │   ├── sections/
+│           │   ├── three/
+│           │   └── ui/
+│           ├── pages/
+│           └── styles/
+│
+├── server/
+│   └── GiftCircle.API/
+│
+├── README.md
+└── .gitignore
 ```
 
-### 🚀 Getting Started
+## 💻 Technology Stack
 
-**Prerequisites**
+### Frontend
+
+| Technology | Purpose |
+|:---|:---|
+| React 19 | User interface |
+| TypeScript | Type safety |
+| Vite | Development and build tooling |
+| Tailwind CSS | Styling and responsive design |
+| Three.js | 3D graphics |
+| React Three Fiber | React-based 3D rendering |
+| Drei | 3D utilities |
+| Framer Motion | Animations |
+| React Router | Client-side navigation |
+| Axios | API communication |
+| Lucide React | Icons |
+
+### Backend
+
+| Technology | Purpose |
+|:---|:---|
+| ASP.NET Core Web API | Backend services |
+| C# | Backend programming |
+| Entity Framework Core | ORM |
+| Microsoft SQL Server | Database |
+| ASP.NET Core Identity | Authentication |
+| JWT | Token-based authentication |
+| SSLCOMMERZ Sandbox | Payment integration testing |
+
+*Backend integrations and database functionality are subject to implementation.*
+
+## 🚀 Getting Started
+
+### Prerequisites
+
 - Node.js and npm
 - .NET SDK
-- Microsoft SQL Server
+- Microsoft SQL Server (when database integration is implemented)
 - Git
 
-**1. Clone the repository**
+### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/GiftCircle.git
+git clone https://github.com/IsratHossainSnigdha/GiftCircle.git
 cd GiftCircle
 ```
 
-**2. Run the frontend**
+### 2. Run the frontend
 
 ```bash
 cd client/giftcircle-ui
@@ -75,7 +114,7 @@ npm install
 npm run dev
 ```
 
-**3. Run the backend**
+### 3. Run the backend
 
 Open another terminal:
 
@@ -85,12 +124,16 @@ dotnet restore
 dotnet run
 ```
 
-### 📊 Development Progress
+## 📊 Development Progress
 
 - [x] GitHub repository setup
 - [x] React frontend scaffold
 - [x] ASP.NET Core Web API scaffold
 - [x] Swagger configuration
+- [x] Premium React + TypeScript homepage
+- [x] Custom 3D gift animation
+- [x] Responsive navigation
+- [x] How It Works section
 - [ ] SQL Server database connection
 - [ ] User registration and authentication
 - [ ] User profile management
@@ -103,7 +146,7 @@ dotnet run
 - [ ] Notifications
 - [ ] Testing and deployment
 
-### 👥 Meet the Team
+## 👥 Meet the Team
 
 | Student ID | Team Member |
 |:---|:---|
@@ -130,12 +173,12 @@ To make group gifting more organized, transparent, and accessible while helping 
 <details>
 <summary>🔐 Payment & Security</summary>
 
-SSLCOMMERZ Sandbox is used for testing payment integration. Social send/request money features are simulated. The prototype does not provide a real user-to-user wallet or payout service.
+SSLCOMMERZ Sandbox is intended for testing payment integration. Social send/request money features are simulated. The prototype does not provide a real user-to-user wallet or payout service.
 
 </details>
 
 <details>
-<summary>📚 Project Information</summary>
+<summary>📌 Project Information</summary>
 
 Developed as part of the CSE 3224 Information System Design & Software Engineering Lab course at AUST.
 
